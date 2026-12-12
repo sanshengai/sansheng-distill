@@ -4,6 +4,8 @@
 
 ## [未发布]
 
+- 书籍批量派发与审阅细节移入专项手册。企业研究和视频取材按当前环境可用的能力交接。
+
 ## [0.12.0] -- 2026-12-12
 
 - 区分材料范围与表达选择，保留不同来源的分歧和缺证标记。
@@ -343,7 +345,7 @@ Hormozi 页上线后复核发现的架构级缺口，Dan Koe 那一版同病且�
 - 跨书概念索引：越蒸越厚的个人知识网络，新书自动与旧书互链
 - 产出为零外链单文件 HTML，可离线 `file://` 打开
 
-装法与网页演示见 README。这是叁笙自己每天在用、清洗脱敏后开源的 Claude Code 技能。
+装法与网页演示见 README。这是经脱敏后开源的 Claude Code 技能。
 
 [0.7.0]: https://github.com/sanshengai/sansheng-distill/tree/v0.7.0
 [0.6.0]: https://github.com/sanshengai/sansheng-distill/tree/v0.6.0

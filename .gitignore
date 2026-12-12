@@ -22,3 +22,4 @@ venv/
 Thumbs.db
 .idea/
 .vscode/
+.githooks/pre-commit.local

@@ -50,6 +50,6 @@ Python >=3.10，命令显式使用 `python3`；先使用项目已有环境，缺
 | HTML 动态验收 | playwright 及 chromium |
 | biography schema 验收 | jsonschema>=4 |
 | YouTube 字幕/评论 | yt-dlp |
-| 无字幕、需要画面/声音 | 可用字幕/ASR 或 sansheng-gemini-video；按上游当前接口配置，不假定某环境变量通用 |
+| 无字幕、需要画面/声音 | 按 [取材与转写](method.md#v0-取材与转写) 选择可用的语音转写或视频理解工具 |
 
 pytest 仅开发与测试需要。安装、模型通道和凭证服从所在环境的规则；不在公开 Skill 固化私有路径、模型、并发或账户。
